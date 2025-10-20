@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h> 
 #include <math.h>
 #include <stdlib.h>
 
@@ -9,8 +9,7 @@ double f(double x)
 
 double df(double x) 
 {
-    const double h = 2.57;
-    return (f(x + h) - f(x - h)) / (2.0 * h);
+    return -2*exp(-2*x) - 2;
 }
 
 double d2f(double x) 
